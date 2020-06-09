@@ -40,7 +40,7 @@ WantedBy=multi-user.target
 
 Make sure to have a backlog of 2048 when creating the HTTP server
 
-````server.listen(80, "185.180.8.152", 2048)````
+````server.listen(80, "public-ip-address", 2048)````
 
 Have a big backlog for high traffic in /etc/sysctl.conf
 
